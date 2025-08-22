@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Simples</title>
+</head>
+<body>
+  <h1>Calculadora com JavaScript</h1>
+  <div id="resultados"></div>
+
+  <script>
+    // Solicita dois números ao usuário
+    let num1 = parseFloat(prompt("Digite o primeiro número:"));
+    let num2 = parseFloat(prompt("Digite o segundo número:"));
+
+    let resultadosDiv = document.getElementById("resultados");
+
+    // Operações aritméticas usando operadores de atribuição
+    let resultado = num1 + num2;
+    console.log("Soma: " + resultado);
+    resultadosDiv.innerHTML += "<p>Soma: " + resultado + "</p>";
+
+    resultado -= num2; // resultado = resultado - num2
+    console.log("Subtração: " + resultado);
+    resultadosDiv.innerHTML += "<p>Subtração: " + resultado + "</p>";
+
+    resultado *= num2; // resultado = resultado * num2
+    console.log("Multiplicação: " + resultado);
+    resultadosDiv.innerHTML += "<p>Multiplicação: " + resultado + "</p>";
+
+    resultado /= num2; // resultado = resultado / num2
+    console.log("Divisão: " + resultado);
+    resultadosDiv.innerHTML += "<p>Divisão: " + resultado + "</p>";
+
+    resultado %= num2; // resultado = resultado % num2
+    console.log("Resto da divisão: " + resultado);
+    resultadosDiv.innerHTML += "<p>Resto da divisão: " + resultado + "</p>";
+  </script>
+</body>
+</html>
